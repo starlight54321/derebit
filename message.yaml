@@ -1,0 +1,9 @@
+token_notfound: Le token est manquant.
+url_success: La requête vers l'URL {} a réussi. # call_api
+url_failure: La requête vers l'URL {} a échoué, le code d'erreur est {}. # mod_exception
+url_failure_code_429: "La requête vers l'URL {} a échoué, le code d'erreur est {} : trop de requêtes. Veuillez réessayer plus tard." # mod_exception
+url_failure_code_404: "La requête vers l'URL {} a échoué, le code d'erreur est {} : la ressource demandée est introuvable." # mod_exception
+url_failure_code_403: "La requête vers l'URL {} a échoué, le code d'erreur est {} : l'URL est valide, mais l'hôte a refusé la connexion." # mod_exception
+connexion_issue: Impossible d'établir une connexion avec l'hôte {} sur le port {}. # mod_exception, mod_decoration
+file_success: La lecture du fichier "{}" a réussi. # mod_function
+file_notfound: Le fichier "{}" est introuvable. # format, export, mod_function

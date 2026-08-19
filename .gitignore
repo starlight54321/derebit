@@ -1,0 +1,6 @@
+*
+!.gitignore
+!requirements.txt
+!README.md
+!*.py
+!*.yaml
