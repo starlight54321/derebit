@@ -176,7 +176,8 @@ def plot_ex(spot, ex_by_strike, exposition_name, day_period):
     total_gex = ex_by_strike.sum() / 1e6
     ax.set_title(f"{exposition_name} · Exposition {total_gex:+.1f}M$ - Expiration <= {day_period} days", color="white", fontsize=16, loc="left")
     plt.tight_layout()
-    fig_path = folder / pathlib.Path(f"({exposition_name}_chart.png")
+    date = datetime.now(UTC).strftime("%Y-%m-%d")
+    fig_path = folder / pathlib.Path(f"{date}_D{day_period}_{exposition_name}_chart.png")
     plt.savefig(fig_path, dpi=100, facecolor="#0d1117")
     return fig
 
